@@ -38,7 +38,34 @@ on high-margin items (no feedback signal telling Maya to bake more).
 
 ### Fishbone (Ishikawa) Diagram — Contributors to the 22% Waste
 
-[ASCII diagram — fill in VS Code]
+``
+                    +-------------------+
+                    |   22% DAILY WASTE |
+                    +---------+---------+
+           +-----------------+-----------------+
+           |                 |                 |
+     +-----v-----+     +-----v-----+     +-----v-----+
+     |   PEOPLE  |     |  PROCESS  |     |   DATA    |
+     +-----------+     +-----------+     +-----------+
+     | Gut-feel  |     | No daily  |     | Messy     |
+     | decisions |     | sales     |     | notebook  |
+     | No        |     | review    |     | (no       |
+     | forecast  |     | No weather|     | structure)|
+     | training  |     | adjustment|     | No weather|
+     +-----------+     +-----------+     | tracking  |
+           |                 |           +-----------+
+           |                 |                 |
+     +-----v-----+     +-----v-----+     +-----v-----+
+     |  WEATHER  |     |  SUPPLY   |     |  DEMAND   |
+     +-----------+     +-----------+     +-----------+
+     | Rain      |     | No        |     | Weekend   |
+     | drops     |     | visibility|     | spikes    |
+     | sales 33% |     | into cost |     | not       |
+     | No        |     | of waste  |     | planned   |
+     | forecast  |     | per item  |     | No event  |
+     | in plan   |     |           |     | awareness |
+     +-----------+     +-----------+     +-----------+
+``
 
 ### KPIs to Track Through All Six Stages
 

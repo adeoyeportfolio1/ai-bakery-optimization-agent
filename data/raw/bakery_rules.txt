@@ -1,0 +1,19 @@
+OVEN CAPACITY: The total number of items baked per day must never exceed 200 units. This is a hard physical constraint.
+
+CROISSANT PREP: Croissants require 24 hours of dough preparation. You cannot make croissants on the same day you bake them. Plan ahead.
+
+ALLERGENS: All products containing gluten must be labeled. Croissants, Sourdough, Muffins, Cinnamon Rolls, and Bagels all contain gluten. Sourdough is dairy-free. All others contain dairy.
+
+WEATHER RULE: When it rains, demand drops by approximately 33%. Reduce bake quantities accordingly.
+
+WEEKEND RULE: Saturday and Sunday demand is approximately 40% higher than weekdays. Increase bake quantities accordingly.
+
+EVENT RULE: When there is a local event such as a farmers market or festival, demand increases by approximately 20%.
+
+STOCKOUT PRIORITY: It is better to stock out of croissants than to waste them. Croissants have the highest waste cost at $1.10 per unit and the highest lost revenue potential.
+
+WASTE TARGET: The daily waste percentage should not exceed 15%. If it does, reduce next day bake quantities.
+
+SHELF LIFE: Croissants and Muffins have a shelf life of 1 day. Sourdough, Cinnamon Rolls, and Bagels have a shelf life of 2 days.
+
+PREP TIME: Sourdough requires 2 hours of prep. Bagels require 1 hour. Muffins and Cinnamon Rolls require 30 minutes.# placeholder

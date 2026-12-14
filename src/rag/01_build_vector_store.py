@@ -53,3 +53,9 @@ for q in queries:
     print(f"\nQUERY: {q}")
     for rank, doc in enumerate(results["documents"][0], start=1):
         print(f"  {rank}. {doc[:110]}...")# placeholder
+
+from chromadb.config import Settings
+client = chromadb.PersistentClient(
+    path="chroma_db",
+    settings=Settings(anonymized_telemetry=False),
+)

@@ -38,4 +38,4 @@ CREATE TABLE IF NOT EXISTS waste (
 
 CREATE INDEX IF NOT EXISTS idx_sales_date ON sales(date);
 CREATE INDEX IF NOT EXISTS idx_sales_product ON sales(product_id);
-CREATE INDEX IF NOT EXISTS idx_waste_date ON waste(date);# placeholder
+CREATE INDEX IF NOT EXISTS idx_waste_date ON waste(date);

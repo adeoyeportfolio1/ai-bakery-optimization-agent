@@ -3,7 +3,7 @@
 
 ### Problem Statement
 
-Crumb & Craft Bakery loses approximately **\$[TBD] per month** through two
+Crumb & Craft Bakery loses approximately **\$2,987.80 per month** through two
 compounding failures:
 
 1. **Over-production waste** — 22% of baked goods are thrown away daily,
@@ -72,7 +72,7 @@ on high-margin items (no feedback signal telling Maya to bake more).
 | KPI | Formula | Baseline (pre-AI) | Target (post-AI) |
 |-----|---------|-------------------|------------------|
 | Daily waste % | (baked - sold) / baked * 100 | 22% | < 15% |
-| Waste cost (\$/day) | sum(waste_units * unit_cost) | [Lab 1.4] | -30% from baseline |
+| Waste cost (\$/day) | sum(waste_units * unit_cost) | $73.04/day | -30% from baseline |
 | Stockout rate (croissants) | Days sold out before 2PM / Total days | ~57% | < 15% |
 | Forecast accuracy (MAPE) | Mean Absolute % Error of bake vs. actual | n/a | < 20% |
 | Revenue recovered (\$/week) | (actual_sold - baseline_sold) * price | 0 | [Lab 1.4 + Stage 5] |

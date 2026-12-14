@@ -1,0 +1,451 @@
+date,product,units_baked,units_sold,price,cost,weather,local_event,is_valid
+2024-09-01,Croissant,87,87,3.5,1.1,,No,True
+2024-09-01,Sourdough,31,31,8.0,2.2,,No,True
+2024-09-01,Muffin,50,50,2.75,0.85,,No,True
+2024-09-01,Cinnamon Roll,43,43,4.0,1.3,,No,True
+2024-09-01,Bagel,56,56,2.5,0.7,,No,True
+2024-09-02,Croissant,75,57,3.5,1.1,Sunny,No,True
+2024-09-02,Sourdough,31,30,8.0,2.2,Sunny,No,True
+2024-09-02,Muffin,50,44,2.75,0.85,Sunny,No,True
+2024-09-02,Cinnamon Roll,53,32,4.0,1.3,Sunny,No,True
+2024-09-02,Bagel,62,54,2.5,0.7,Sunny,No,True
+2024-09-03,Croissant,95,53,3.5,1.1,Cloudy,No,True
+2024-09-03,Sourdough,31,22,8.0,2.2,Cloudy,No,True
+2024-09-03,Muffin,42,39,2.75,0.85,Cloudy,No,True
+2024-09-03,Cinnamon Roll,43,23,4.0,1.3,Cloudy,No,True
+2024-09-03,Bagel,62,35,2.5,0.7,Cloudy,No,True
+2024-09-04,Croissant,75,54,3.5,1.1,Sunny,No,True
+2024-09-04,Sourdough,31,21,8.0,2.2,Sunny,No,True
+2024-09-04,Muffin,50,41,2.75,0.85,Sunny,No,True
+2024-09-04,Cinnamon Roll,43,30,4.0,1.3,Sunny,No,True
+2024-09-04,Bagel,62,39,2.5,0.7,Sunny,No,True
+2024-09-05,Croissant,68,49,3.5,1.1,Rain,No,True
+2024-09-05,Sourdough,26,16,8.0,2.2,Rain,No,True
+2024-09-05,Muffin,42,27,2.75,0.85,Rain,No,True
+2024-09-05,Cinnamon Roll,48,18,4.0,1.3,Rain,No,True
+2024-09-05,Bagel,62,30,2.5,0.7,Rain,No,True
+2024-09-06,Croissant,75,40,3.5,1.1,Rain,No,True
+2024-09-06,Sourdough,31,13,8.0,2.2,Rain,No,True
+2024-09-06,Muffin,55,28,2.75,0.85,Rain,No,True
+2024-09-06,Cinnamon Roll,43,21,4.0,1.3,Rain,No,True
+2024-09-06,Bagel,63,32,2.5,0.7,Rain,No,True
+2024-09-07,Croissant,75,51,3.5,1.1,Rain,No,True
+2024-09-07,Sourdough,31,29,8.0,2.2,Rain,No,True
+2024-09-07,Muffin,50,37,2.75,0.85,Rain,No,True
+2024-09-07,Cinnamon Roll,43,27,4.0,1.3,Rain,No,True
+2024-09-07,Bagel,50,50,2.5,0.7,Rain,No,True
+2024-09-08,Croissant,75,55,3.5,1.1,Rain,Yes,True
+2024-09-08,Sourdough,31,29,8.0,2.2,Rain,Yes,True
+2024-09-08,Muffin,50,31,2.75,0.85,Rain,Yes,True
+2024-09-08,Cinnamon Roll,45,31,4.0,1.3,Rain,Yes,True
+2024-09-08,Bagel,62,57,2.5,0.7,Rain,Yes,True
+2024-09-09,Croissant,75,67,3.5,1.1,Windy,Yes,True
+2024-09-09,Sourdough,31,26,8.0,2.2,Windy,Yes,True
+2024-09-09,Muffin,50,40,2.75,0.85,Windy,Yes,True
+2024-09-09,Cinnamon Roll,43,34,4.0,1.3,Windy,Yes,True
+2024-09-09,Bagel,62,39,2.5,0.7,Windy,Yes,True
+2024-09-10,Croissant,75,35,3.5,1.1,Rain,No,True
+2024-09-10,Sourdough,25,15,8.0,2.2,Rain,No,True
+2024-09-10,Muffin,55,31,2.75,0.85,Rain,No,True
+2024-09-10,Cinnamon Roll,43,24,4.0,1.3,Rain,No,True
+2024-09-10,Bagel,62,24,2.5,0.7,Rain,No,True
+2024-09-11,Croissant,75,62,3.5,1.1,Sunny,No,True
+2024-09-11,Sourdough,33,23,8.0,2.2,Sunny,No,True
+2024-09-11,Muffin,50,35,2.75,0.85,Sunny,No,True
+2024-09-11,Cinnamon Roll,43,38,4.0,1.3,Sunny,No,True
+2024-09-11,Bagel,77,57,2.5,0.7,Sunny,No,True
+2024-09-12,Croissant,65,45,3.5,1.1,Rain,No,True
+2024-09-12,Sourdough,35,14,8.0,2.2,Rain,No,True
+2024-09-12,Muffin,50,25,2.75,0.85,Rain,No,True
+2024-09-12,Cinnamon Roll,43,24,4.0,1.3,Rain,No,True
+2024-09-12,Bagel,62,38,2.5,0.7,Rain,No,True
+2024-09-13,Croissant,75,55,3.5,1.1,Sunny,No,True
+2024-09-13,Sourdough,31,24,8.0,2.2,Sunny,No,True
+2024-09-13,Muffin,59,33,2.75,0.85,Sunny,No,True
+2024-09-13,Cinnamon Roll,43,28,4.0,1.3,Sunny,No,True
+2024-09-13,Bagel,62,56,2.5,0.7,Sunny,No,True
+2024-09-14,Croissant,73,73,3.5,1.1,Sunny,No,True
+2024-09-14,Sourdough,31,31,8.0,2.2,Sunny,No,True
+2024-09-14,Muffin,50,50,2.75,0.85,Sunny,No,True
+2024-09-14,Cinnamon Roll,39,39,4.0,1.3,Sunny,No,True
+2024-09-14,Bagel,62,62,2.5,0.7,Sunny,No,True
+2024-09-15,Croissant,88,88,3.5,1.1,Sunny,No,True
+2024-09-15,Sourdough,31,31,8.0,2.2,Sunny,No,True
+2024-09-15,Muffin,51,51,2.75,0.85,Sunny,No,True
+2024-09-15,Cinnamon Roll,43,43,4.0,1.3,Sunny,No,True
+2024-09-15,Bagel,76,42,2.5,0.7,Sunny,No,True
+2024-09-16,Croissant,75,57,3.5,1.1,Windy,No,True
+2024-09-16,Sourdough,31,21,8.0,2.2,Windy,No,True
+2024-09-16,Muffin,50,32,2.75,0.85,Windy,No,True
+2024-09-16,Cinnamon Roll,43,30,4.0,1.3,Windy,No,True
+2024-09-16,Bagel,62,29,2.5,0.7,Windy,No,True
+2024-09-17,Croissant,68,38,3.5,1.1,Rain,No,True
+2024-09-17,Sourdough,31,17,8.0,2.2,Rain,No,True
+2024-09-17,Muffin,50,32,2.75,0.85,Rain,No,True
+2024-09-17,Cinnamon Roll,39,21,4.0,1.3,Rain,No,True
+2024-09-17,Bagel,69,29,2.5,0.7,Rain,No,True
+2024-09-18,Croissant,75,66,3.5,1.1,Rain,Yes,True
+2024-09-18,Sourdough,31,31,8.0,2.2,Rain,Yes,True
+2024-09-18,Muffin,52,50,2.75,0.85,Rain,Yes,True
+2024-09-18,Cinnamon Roll,43,38,4.0,1.3,Rain,Yes,True
+2024-09-18,Bagel,62,62,2.5,0.7,Rain,Yes,True
+2024-09-19,Croissant,75,51,3.5,1.1,Windy,No,True
+2024-09-19,Sourdough,35,24,8.0,2.2,Windy,No,True
+2024-09-19,Muffin,50,30,2.75,0.85,Windy,No,True
+2024-09-19,Cinnamon Roll,43,28,4.0,1.3,Windy,No,True
+2024-09-19,Bagel,62,40,2.5,0.7,Windy,No,True
+2024-09-20,Croissant,75,46,3.5,1.1,Sunny,No,True
+2024-09-20,Sourdough,31,26,8.0,2.2,Sunny,No,True
+2024-09-20,Muffin,50,41,2.75,0.85,Sunny,No,True
+2024-09-20,Cinnamon Roll,38,35,4.0,1.3,Sunny,No,True
+2024-09-20,Bagel,62,48,2.5,0.7,Sunny,No,True
+2024-09-21,Croissant,75,56,3.5,1.1,Windy,No,True
+2024-09-21,Sourdough,37,27,8.0,2.2,Windy,No,True
+2024-09-21,Muffin,50,45,2.75,0.85,Windy,No,True
+2024-09-21,Cinnamon Roll,48,36,4.0,1.3,Windy,No,True
+2024-09-21,Bagel,62,58,2.5,0.7,Windy,No,True
+2024-09-22,Croissant,75,75,3.5,1.1,Sunny,No,True
+2024-09-22,Sourdough,32,32,8.0,2.2,Sunny,No,True
+2024-09-22,Muffin,50,50,2.75,0.85,Sunny,No,True
+2024-09-22,Cinnamon Roll,42,42,4.0,1.3,Sunny,No,True
+2024-09-22,Bagel,62,62,2.5,0.7,Sunny,No,True
+2024-09-23,Croissant,86,28,3.5,1.1,Rain,No,True
+2024-09-23,Sourdough,31,16,8.0,2.2,Rain,No,True
+2024-09-23,Muffin,50,27,2.75,0.85,Rain,No,True
+2024-09-23,Cinnamon Roll,43,32,4.0,1.3,Rain,No,True
+2024-09-23,Bagel,62,32,2.5,0.7,Rain,No,True
+2024-09-24,Croissant,75,59,3.5,1.1,Cloudy,No,True
+2024-09-24,Sourdough,31,23,8.0,2.2,Cloudy,No,True
+2024-09-24,Muffin,50,31,2.75,0.85,Cloudy,No,True
+2024-09-24,Cinnamon Roll,46,38,4.0,1.3,Cloudy,No,True
+2024-09-24,Bagel,62,52,2.5,0.7,Cloudy,No,True
+2024-09-25,Croissant,75,67,3.5,1.1,Cloudy,No,True
+2024-09-25,Sourdough,25,21,8.0,2.2,Cloudy,No,True
+2024-09-25,Muffin,50,48,2.75,0.85,Cloudy,No,True
+2024-09-25,Cinnamon Roll,43,27,4.0,1.3,Cloudy,No,True
+2024-09-25,Bagel,62,54,2.5,0.7,Cloudy,No,True
+2024-09-26,Croissant,84,84,3.5,1.1,Cloudy,Yes,True
+2024-09-26,Sourdough,31,24,8.0,2.2,Cloudy,Yes,True
+2024-09-26,Muffin,50,41,2.75,0.85,Cloudy,Yes,True
+2024-09-26,Cinnamon Roll,48,40,4.0,1.3,Cloudy,Yes,True
+2024-09-26,Bagel,62,52,2.5,0.7,Cloudy,Yes,True
+2024-09-27,Croissant,71,30,3.5,1.1,Rain,No,True
+2024-09-27,Sourdough,31,16,8.0,2.2,Rain,No,True
+2024-09-27,Muffin,51,22,2.75,0.85,Rain,No,True
+2024-09-27,Cinnamon Roll,43,25,4.0,1.3,Rain,No,True
+2024-09-27,Bagel,62,28,2.5,0.7,Rain,No,True
+2024-09-28,Croissant,73,73,3.5,1.1,Sunny,No,True
+2024-09-28,Sourdough,28,28,8.0,2.2,Sunny,No,True
+2024-09-28,Muffin,50,50,2.75,0.85,Sunny,No,True
+2024-09-28,Cinnamon Roll,43,43,4.0,1.3,Sunny,No,True
+2024-09-28,Bagel,62,57,2.5,0.7,Sunny,No,True
+2024-09-29,Croissant,75,75,3.5,1.1,Sunny,No,True
+2024-09-29,Sourdough,38,38,8.0,2.2,Sunny,No,True
+2024-09-29,Muffin,62,42,2.75,0.85,Sunny,No,True
+2024-09-29,Cinnamon Roll,43,43,4.0,1.3,Sunny,No,True
+2024-09-29,Bagel,58,58,2.5,0.7,Sunny,No,True
+2024-09-30,Croissant,75,63,3.5,1.1,Cloudy,No,True
+2024-09-30,Sourdough,32,19,8.0,2.2,Cloudy,No,True
+2024-09-30,Muffin,50,30,2.75,0.85,Cloudy,No,True
+2024-09-30,Cinnamon Roll,43,35,4.0,1.3,Cloudy,No,True
+2024-09-30,Bagel,62,49,2.5,0.7,Cloudy,No,True
+2024-10-01,Croissant,96,62,3.5,1.1,Cloudy,No,True
+2024-10-01,Sourdough,31,26,8.0,2.2,Cloudy,No,True
+2024-10-01,Muffin,50,35,2.75,0.85,Cloudy,No,True
+2024-10-01,Cinnamon Roll,43,36,4.0,1.3,Cloudy,No,True
+2024-10-01,Bagel,78,52,2.5,0.7,Cloudy,No,True
+2024-10-02,Croissant,75,50,3.5,1.1,Cloudy,No,True
+2024-10-02,Sourdough,26,26,8.0,2.2,Cloudy,No,True
+2024-10-02,Muffin,50,40,2.75,0.85,Cloudy,No,True
+2024-10-02,Cinnamon Roll,43,27,4.0,1.3,Cloudy,No,True
+2024-10-02,Bagel,62,52,2.5,0.7,Cloudy,No,True
+2024-10-03,Croissant,63,51,3.5,1.1,Sunny,No,True
+2024-10-03,Sourdough,31,27,8.0,2.2,Sunny,No,True
+2024-10-03,Muffin,50,46,2.75,0.85,Sunny,No,True
+2024-10-03,Cinnamon Roll,43,30,4.0,1.3,Sunny,No,True
+2024-10-03,Bagel,62,57,2.5,0.7,Sunny,No,True
+2024-10-04,Croissant,89,60,3.5,1.1,Cloudy,No,True
+2024-10-04,Sourdough,31,26,8.0,2.2,Cloudy,No,True
+2024-10-04,Muffin,63,48,2.75,0.85,Cloudy,No,True
+2024-10-04,Cinnamon Roll,43,32,4.0,1.3,Cloudy,No,True
+2024-10-04,Bagel,62,42,2.5,0.7,Cloudy,No,True
+2024-10-05,Croissant,92,69,3.5,1.1,Cloudy,No,True
+2024-10-05,Sourdough,31,29,8.0,2.2,Cloudy,No,True
+2024-10-05,Muffin,60,52,2.75,0.85,Cloudy,No,True
+2024-10-05,Cinnamon Roll,43,43,4.0,1.3,Cloudy,No,True
+2024-10-05,Bagel,62,62,2.5,0.7,Cloudy,No,True
+2024-10-06,Croissant,75,75,3.5,1.1,Cloudy,No,True
+2024-10-06,Sourdough,25,25,8.0,2.2,Cloudy,No,True
+2024-10-06,Muffin,50,50,2.75,0.85,Cloudy,No,True
+2024-10-06,Cinnamon Roll,43,43,4.0,1.3,Cloudy,No,True
+2024-10-06,Bagel,62,62,2.5,0.7,Cloudy,No,True
+2024-10-07,Croissant,75,52,3.5,1.1,Rain,Yes,True
+2024-10-07,Sourdough,39,17,8.0,2.2,Rain,Yes,True
+2024-10-07,Muffin,42,26,2.75,0.85,Rain,Yes,True
+2024-10-07,Cinnamon Roll,43,30,4.0,1.3,Rain,Yes,True
+2024-10-07,Bagel,62,38,2.5,0.7,Rain,Yes,True
+2024-10-08,Croissant,93,44,3.5,1.1,Rain,No,True
+2024-10-08,Sourdough,25,17,8.0,2.2,Rain,No,True
+2024-10-08,Muffin,50,26,2.75,0.85,Rain,No,True
+2024-10-08,Cinnamon Roll,43,20,4.0,1.3,Rain,No,True
+2024-10-08,Bagel,62,25,2.5,0.7,Rain,No,True
+2024-10-09,Croissant,75,63,3.5,1.1,Cloudy,Yes,True
+2024-10-09,Sourdough,31,31,8.0,2.2,Cloudy,Yes,True
+2024-10-09,Muffin,50,47,2.75,0.85,Cloudy,Yes,True
+2024-10-09,Cinnamon Roll,43,32,4.0,1.3,Cloudy,Yes,True
+2024-10-09,Bagel,62,58,2.5,0.7,Cloudy,Yes,True
+2024-10-10,Croissant,75,42,3.5,1.1,Rain,No,True
+2024-10-10,Sourdough,31,14,8.0,2.2,Rain,No,True
+2024-10-10,Muffin,50,27,2.75,0.85,Rain,No,True
+2024-10-10,Cinnamon Roll,48,23,4.0,1.3,Rain,No,True
+2024-10-10,Bagel,62,27,2.5,0.7,Rain,No,True
+2024-10-11,Croissant,75,60,3.5,1.1,Cloudy,No,True
+2024-10-11,Sourdough,29,25,8.0,2.2,Cloudy,No,True
+2024-10-11,Muffin,50,44,2.75,0.85,Cloudy,No,True
+2024-10-11,Cinnamon Roll,43,38,4.0,1.3,Cloudy,No,True
+2024-10-11,Bagel,62,37,2.5,0.7,Cloudy,No,True
+2024-10-12,Croissant,75,61,3.5,1.1,Windy,No,True
+2024-10-12,Sourdough,31,31,8.0,2.2,Windy,No,True
+2024-10-12,Muffin,50,50,2.75,0.85,Windy,No,True
+2024-10-12,Cinnamon Roll,43,43,4.0,1.3,Windy,No,True
+2024-10-12,Bagel,62,62,2.5,0.7,Windy,No,True
+2024-10-13,Croissant,75,61,3.5,1.1,Rain,No,True
+2024-10-13,Sourdough,31,27,8.0,2.2,Rain,No,True
+2024-10-13,Muffin,50,42,2.75,0.85,Rain,No,True
+2024-10-13,Cinnamon Roll,43,36,4.0,1.3,Rain,No,True
+2024-10-13,Bagel,55,44,2.5,0.7,Rain,No,True
+2024-10-14,Croissant,75,66,3.5,1.1,Rain,No,True
+2024-10-14,Sourdough,31,22,8.0,2.2,Rain,No,True
+2024-10-14,Muffin,50,38,2.75,0.85,Rain,No,True
+2024-10-14,Cinnamon Roll,43,32,4.0,1.3,Rain,No,True
+2024-10-14,Bagel,62,50,2.5,0.7,Rain,No,True
+2024-10-15,Croissant,75,68,3.5,1.1,Windy,No,True
+2024-10-15,Sourdough,36,15,8.0,2.2,Windy,No,True
+2024-10-15,Muffin,50,37,2.75,0.85,Windy,No,True
+2024-10-15,Cinnamon Roll,43,22,4.0,1.3,Windy,No,True
+2024-10-15,Bagel,79,39,2.5,0.7,Windy,No,True
+2024-10-16,Croissant,75,69,3.5,1.1,Windy,No,True
+2024-10-16,Sourdough,31,25,8.0,2.2,Windy,No,True
+2024-10-16,Muffin,50,33,2.75,0.85,Windy,No,True
+2024-10-16,Cinnamon Roll,43,31,4.0,1.3,Windy,No,True
+2024-10-16,Bagel,62,55,2.5,0.7,Windy,No,True
+2024-10-17,Croissant,75,35,3.5,1.1,Rain,No,True
+2024-10-17,Sourdough,31,17,8.0,2.2,Rain,No,True
+2024-10-17,Muffin,50,26,2.75,0.85,Rain,No,True
+2024-10-17,Cinnamon Roll,43,21,4.0,1.3,Rain,No,True
+2024-10-17,Bagel,62,44,2.5,0.7,Rain,No,True
+2024-10-18,Croissant,69,62,3.5,1.1,Cloudy,No,True
+2024-10-18,Sourdough,31,16,8.0,2.2,Cloudy,No,True
+2024-10-18,Muffin,50,39,2.75,0.85,Cloudy,No,True
+2024-10-18,Cinnamon Roll,43,29,4.0,1.3,Cloudy,No,True
+2024-10-18,Bagel,62,53,2.5,0.7,Cloudy,No,True
+2024-10-19,Croissant,72,49,3.5,1.1,Rain,No,True
+2024-10-19,Sourdough,31,23,8.0,2.2,Rain,No,True
+2024-10-19,Muffin,43,40,2.75,0.85,Rain,No,True
+2024-10-19,Cinnamon Roll,43,37,4.0,1.3,Rain,No,True
+2024-10-19,Bagel,56,38,2.5,0.7,Rain,No,True
+2024-10-20,Croissant,75,67,3.5,1.1,Windy,No,True
+2024-10-20,Sourdough,31,27,8.0,2.2,Windy,No,True
+2024-10-20,Muffin,50,42,2.75,0.85,Windy,No,True
+2024-10-20,Cinnamon Roll,43,43,4.0,1.3,Windy,No,True
+2024-10-20,Bagel,62,62,2.5,0.7,Windy,No,True
+2024-10-21,Croissant,74,41,3.5,1.1,Windy,No,True
+2024-10-21,Sourdough,31,24,8.0,2.2,Windy,No,True
+2024-10-21,Muffin,50,44,2.75,0.85,Windy,No,True
+2024-10-21,Cinnamon Roll,43,34,4.0,1.3,Windy,No,True
+2024-10-21,Bagel,62,32,2.5,0.7,Windy,No,True
+2024-10-22,Croissant,75,52,3.5,1.1,Cloudy,No,True
+2024-10-22,Sourdough,31,28,8.0,2.2,Cloudy,No,True
+2024-10-22,Muffin,50,33,2.75,0.85,Cloudy,No,True
+2024-10-22,Cinnamon Roll,43,35,4.0,1.3,Cloudy,No,True
+2024-10-22,Bagel,62,53,2.5,0.7,Cloudy,No,True
+2024-10-23,Croissant,75,43,3.5,1.1,Windy,No,True
+2024-10-23,Sourdough,31,21,8.0,2.2,Windy,No,True
+2024-10-23,Muffin,50,17,2.75,0.85,Windy,No,True
+2024-10-23,Cinnamon Roll,43,25,4.0,1.3,Windy,No,True
+2024-10-23,Bagel,62,40,2.5,0.7,Windy,No,True
+2024-10-24,Croissant,75,41,3.5,1.1,Windy,No,True
+2024-10-24,Sourdough,31,26,8.0,2.2,Windy,No,True
+2024-10-24,Muffin,50,26,2.75,0.85,Windy,No,True
+2024-10-24,Cinnamon Roll,43,27,4.0,1.3,Windy,No,True
+2024-10-24,Bagel,79,43,2.5,0.7,Windy,No,True
+2024-10-25,Croissant,80,74,3.5,1.1,Windy,Yes,True
+2024-10-25,Sourdough,31,20,8.0,2.2,Windy,Yes,True
+2024-10-25,Muffin,50,47,2.75,0.85,Windy,Yes,True
+2024-10-25,Cinnamon Roll,43,35,4.0,1.3,Windy,Yes,True
+2024-10-25,Bagel,62,43,2.5,0.7,Windy,Yes,True
+2024-10-26,Croissant,60,60,3.5,1.1,Sunny,No,True
+2024-10-26,Sourdough,26,26,8.0,2.2,Sunny,No,True
+2024-10-26,Muffin,50,50,2.75,0.85,Sunny,No,True
+2024-10-26,Cinnamon Roll,43,43,4.0,1.3,Sunny,No,True
+2024-10-26,Bagel,71,65,2.5,0.7,Sunny,No,True
+2024-10-27,Croissant,75,57,3.5,1.1,Rain,No,True
+2024-10-27,Sourdough,37,25,8.0,2.2,Rain,No,True
+2024-10-27,Muffin,50,46,2.75,0.85,Rain,No,True
+2024-10-27,Cinnamon Roll,34,26,4.0,1.3,Rain,No,True
+2024-10-27,Bagel,62,61,2.5,0.7,Rain,No,True
+2024-10-28,Croissant,85,36,3.5,1.1,Windy,No,True
+2024-10-28,Sourdough,31,20,8.0,2.2,Windy,No,True
+2024-10-28,Muffin,59,37,2.75,0.85,Windy,No,True
+2024-10-28,Cinnamon Roll,43,31,4.0,1.3,Windy,No,True
+2024-10-28,Bagel,62,38,2.5,0.7,Windy,No,True
+2024-10-29,Croissant,79,58,3.5,1.1,Sunny,No,True
+2024-10-29,Sourdough,31,23,8.0,2.2,Sunny,No,True
+2024-10-29,Muffin,56,36,2.75,0.85,Sunny,No,True
+2024-10-29,Cinnamon Roll,43,39,4.0,1.3,Sunny,No,True
+2024-10-29,Bagel,62,52,2.5,0.7,Sunny,No,True
+2024-10-30,Croissant,75,45,3.5,1.1,Windy,No,True
+2024-10-30,Sourdough,31,24,8.0,2.2,Windy,No,True
+2024-10-30,Muffin,50,35,2.75,0.85,Windy,No,True
+2024-10-30,Cinnamon Roll,43,33,4.0,1.3,Windy,No,True
+2024-10-30,Bagel,62,46,2.5,0.7,Windy,No,True
+2024-10-31,Croissant,75,35,3.5,1.1,Rain,No,True
+2024-10-31,Sourdough,31,15,8.0,2.2,Rain,No,True
+2024-10-31,Muffin,50,29,2.75,0.85,Rain,No,True
+2024-10-31,Cinnamon Roll,43,25,4.0,1.3,Rain,No,True
+2024-10-31,Bagel,62,33,2.5,0.7,Rain,No,True
+2024-11-01,Croissant,75,69,3.5,1.1,Cloudy,Yes,True
+2024-11-01,Sourdough,32,32,8.0,2.2,Cloudy,Yes,True
+2024-11-01,Muffin,50,41,2.75,0.85,Cloudy,Yes,True
+2024-11-01,Cinnamon Roll,43,43,4.0,1.3,Cloudy,Yes,True
+2024-11-01,Bagel,75,55,2.5,0.7,Cloudy,Yes,True
+2024-11-02,Croissant,70,70,3.5,1.1,Cloudy,No,True
+2024-11-02,Sourdough,31,31,8.0,2.2,Cloudy,No,True
+2024-11-02,Muffin,50,50,2.75,0.85,Cloudy,No,True
+2024-11-02,Cinnamon Roll,43,43,4.0,1.3,Cloudy,No,True
+2024-11-02,Bagel,62,62,2.5,0.7,Cloudy,No,True
+2024-11-03,Croissant,75,75,3.5,1.1,Cloudy,No,True
+2024-11-03,Sourdough,31,31,8.0,2.2,Cloudy,No,True
+2024-11-03,Muffin,50,50,2.75,0.85,Cloudy,No,True
+2024-11-03,Cinnamon Roll,43,43,4.0,1.3,Cloudy,No,True
+2024-11-03,Bagel,62,62,2.5,0.7,Cloudy,No,True
+2024-11-04,Croissant,75,60,3.5,1.1,Sunny,No,True
+2024-11-04,Sourdough,31,27,8.0,2.2,Sunny,No,True
+2024-11-04,Muffin,50,35,2.75,0.85,Sunny,No,True
+2024-11-04,Cinnamon Roll,43,43,4.0,1.3,Sunny,No,True
+2024-11-04,Bagel,62,42,2.5,0.7,Sunny,No,True
+2024-11-05,Croissant,75,41,3.5,1.1,Windy,No,True
+2024-11-05,Sourdough,31,24,8.0,2.2,Windy,No,True
+2024-11-05,Muffin,50,38,2.75,0.85,Windy,No,True
+2024-11-05,Cinnamon Roll,49,32,4.0,1.3,Windy,No,True
+2024-11-05,Bagel,62,46,2.5,0.7,Windy,No,True
+2024-11-06,Croissant,82,56,3.5,1.1,Cloudy,No,True
+2024-11-06,Sourdough,31,20,8.0,2.2,Cloudy,No,True
+2024-11-06,Muffin,50,38,2.75,0.85,Cloudy,No,True
+2024-11-06,Cinnamon Roll,43,29,4.0,1.3,Cloudy,No,True
+2024-11-06,Bagel,62,54,2.5,0.7,Cloudy,No,True
+2024-11-07,Croissant,80,39,3.5,1.1,Rain,No,True
+2024-11-07,Sourdough,39,14,8.0,2.2,Rain,No,True
+2024-11-07,Muffin,50,25,2.75,0.85,Rain,No,True
+2024-11-07,Cinnamon Roll,43,24,4.0,1.3,Rain,No,True
+2024-11-07,Bagel,76,30,2.5,0.7,Rain,No,True
+2024-11-08,Croissant,77,53,3.5,1.1,Windy,Yes,True
+2024-11-08,Sourdough,31,26,8.0,2.2,Windy,Yes,True
+2024-11-08,Muffin,50,42,2.75,0.85,Windy,Yes,True
+2024-11-08,Cinnamon Roll,52,32,4.0,1.3,Windy,Yes,True
+2024-11-08,Bagel,51,47,2.5,0.7,Windy,Yes,True
+2024-11-09,Croissant,65,65,3.5,1.1,Windy,No,True
+2024-11-09,Sourdough,31,27,8.0,2.2,Windy,No,True
+2024-11-09,Muffin,50,44,2.75,0.85,Windy,No,True
+2024-11-09,Cinnamon Roll,43,43,4.0,1.3,Windy,No,True
+2024-11-09,Bagel,73,67,2.5,0.7,Windy,No,True
+2024-11-10,Croissant,75,75,3.5,1.1,Cloudy,No,True
+2024-11-10,Sourdough,33,33,8.0,2.2,Cloudy,No,True
+2024-11-10,Muffin,50,50,2.75,0.85,Cloudy,No,True
+2024-11-10,Cinnamon Roll,43,43,4.0,1.3,Cloudy,No,True
+2024-11-10,Bagel,79,66,2.5,0.7,Cloudy,No,True
+2024-11-11,Croissant,84,50,3.5,1.1,Sunny,No,True
+2024-11-11,Sourdough,27,24,8.0,2.2,Sunny,No,True
+2024-11-11,Muffin,40,38,2.75,0.85,Sunny,No,True
+2024-11-11,Cinnamon Roll,43,36,4.0,1.3,Sunny,No,True
+2024-11-11,Bagel,62,43,2.5,0.7,Sunny,No,True
+2024-11-12,Croissant,92,64,3.5,1.1,Sunny,No,True
+2024-11-12,Sourdough,28,28,8.0,2.2,Sunny,No,True
+2024-11-12,Muffin,59,39,2.75,0.85,Sunny,No,True
+2024-11-12,Cinnamon Roll,43,37,4.0,1.3,Sunny,No,True
+2024-11-12,Bagel,62,55,2.5,0.7,Sunny,No,True
+2024-11-13,Croissant,75,53,3.5,1.1,Cloudy,No,True
+2024-11-13,Sourdough,31,24,8.0,2.2,Cloudy,No,True
+2024-11-13,Muffin,50,38,2.75,0.85,Cloudy,No,True
+2024-11-13,Cinnamon Roll,37,33,4.0,1.3,Cloudy,No,True
+2024-11-13,Bagel,62,41,2.5,0.7,Cloudy,No,True
+2024-11-14,Croissant,75,40,3.5,1.1,Rain,No,True
+2024-11-14,Sourdough,31,18,8.0,2.2,Rain,No,True
+2024-11-14,Muffin,53,32,2.75,0.85,Rain,No,True
+2024-11-14,Cinnamon Roll,43,26,4.0,1.3,Rain,No,True
+2024-11-14,Bagel,62,44,2.5,0.7,Rain,No,True
+2024-11-15,Croissant,68,45,3.5,1.1,Windy,No,True
+2024-11-15,Sourdough,31,24,8.0,2.2,Windy,No,True
+2024-11-15,Muffin,50,34,2.75,0.85,Windy,No,True
+2024-11-15,Cinnamon Roll,43,39,4.0,1.3,Windy,No,True
+2024-11-15,Bagel,73,37,2.5,0.7,Windy,No,True
+2024-11-16,Croissant,79,49,3.5,1.1,Rain,No,True
+2024-11-16,Sourdough,31,21,8.0,2.2,Rain,No,True
+2024-11-16,Muffin,64,25,2.75,0.85,Rain,No,True
+2024-11-16,Cinnamon Roll,43,30,4.0,1.3,Rain,No,True
+2024-11-16,Bagel,62,41,2.5,0.7,Rain,No,True
+2024-11-17,Croissant,75,75,3.5,1.1,Sunny,No,True
+2024-11-17,Sourdough,27,27,8.0,2.2,Sunny,No,True
+2024-11-17,Muffin,50,50,2.75,0.85,Sunny,No,True
+2024-11-17,Cinnamon Roll,43,43,4.0,1.3,Sunny,No,True
+2024-11-17,Bagel,62,62,2.5,0.7,Sunny,No,True
+2024-11-18,Croissant,75,44,3.5,1.1,Windy,No,True
+2024-11-18,Sourdough,31,22,8.0,2.2,Windy,No,True
+2024-11-18,Muffin,50,27,2.75,0.85,Windy,No,True
+2024-11-18,Cinnamon Roll,43,37,4.0,1.3,Windy,No,True
+2024-11-18,Bagel,62,50,2.5,0.7,Windy,No,True
+2024-11-19,Croissant,75,55,3.5,1.1,Sunny,No,True
+2024-11-19,Sourdough,30,18,8.0,2.2,Sunny,No,True
+2024-11-19,Muffin,50,48,2.75,0.85,Sunny,No,True
+2024-11-19,Cinnamon Roll,43,34,4.0,1.3,Sunny,No,True
+2024-11-19,Bagel,62,59,2.5,0.7,Sunny,No,True
+2024-11-20,Croissant,93,52,3.5,1.1,Cloudy,Yes,True
+2024-11-20,Sourdough,31,25,8.0,2.2,Cloudy,Yes,True
+2024-11-20,Muffin,55,45,2.75,0.85,Cloudy,Yes,True
+2024-11-20,Cinnamon Roll,43,40,4.0,1.3,Cloudy,Yes,True
+2024-11-20,Bagel,62,53,2.5,0.7,Cloudy,Yes,True
+2024-11-21,Croissant,97,43,3.5,1.1,Rain,No,True
+2024-11-21,Sourdough,31,14,8.0,2.2,Rain,No,True
+2024-11-21,Muffin,50,26,2.75,0.85,Rain,No,True
+2024-11-21,Cinnamon Roll,52,23,4.0,1.3,Rain,No,True
+2024-11-21,Bagel,62,36,2.5,0.7,Rain,No,True
+2024-11-22,Croissant,75,44,3.5,1.1,Rain,No,True
+2024-11-22,Sourdough,31,13,8.0,2.2,Rain,No,True
+2024-11-22,Muffin,53,20,2.75,0.85,Rain,No,True
+2024-11-22,Cinnamon Roll,43,27,4.0,1.3,Rain,No,True
+2024-11-22,Bagel,62,35,2.5,0.7,Rain,No,True
+2024-11-23,Croissant,75,70,3.5,1.1,Cloudy,No,True
+2024-11-23,Sourdough,31,31,8.0,2.2,Cloudy,No,True
+2024-11-23,Muffin,50,50,2.75,0.85,Cloudy,No,True
+2024-11-23,Cinnamon Roll,43,43,4.0,1.3,Cloudy,No,True
+2024-11-23,Bagel,62,62,2.5,0.7,Cloudy,No,True
+2024-11-24,Croissant,75,73,3.5,1.1,Rain,No,True
+2024-11-24,Sourdough,31,29,8.0,2.2,Rain,No,True
+2024-11-24,Muffin,50,36,2.75,0.85,Rain,No,True
+2024-11-24,Cinnamon Roll,43,37,4.0,1.3,Rain,No,True
+2024-11-24,Bagel,62,51,2.5,0.7,Rain,No,True
+2024-11-25,Croissant,75,48,3.5,1.1,Rain,No,True
+2024-11-25,Sourdough,31,14,8.0,2.2,Rain,No,True
+2024-11-25,Muffin,57,29,2.75,0.85,Rain,No,True
+2024-11-25,Cinnamon Roll,43,27,4.0,1.3,Rain,No,True
+2024-11-25,Bagel,73,24,2.5,0.7,Rain,No,True
+2024-11-26,Croissant,75,49,3.5,1.1,Sunny,No,True
+2024-11-26,Sourdough,31,17,8.0,2.2,Sunny,No,True
+2024-11-26,Muffin,50,38,2.75,0.85,Sunny,No,True
+2024-11-26,Cinnamon Roll,43,38,4.0,1.3,Sunny,No,True
+2024-11-26,Bagel,62,61,2.5,0.7,Sunny,No,True
+2024-11-27,Croissant,75,69,3.5,1.1,Cloudy,Yes,True
+2024-11-27,Sourdough,31,31,8.0,2.2,Cloudy,Yes,True
+2024-11-27,Muffin,50,36,2.75,0.85,Cloudy,Yes,True
+2024-11-27,Cinnamon Roll,43,29,4.0,1.3,Cloudy,Yes,True
+2024-11-27,Bagel,62,56,2.5,0.7,Cloudy,Yes,True
+2024-11-28,Croissant,75,75,3.5,1.1,Cloudy,Yes,True
+2024-11-28,Sourdough,31,29,8.0,2.2,Cloudy,Yes,True
+2024-11-28,Muffin,59,33,2.75,0.85,Cloudy,Yes,True
+2024-11-28,Cinnamon Roll,47,41,4.0,1.3,Cloudy,Yes,True
+2024-11-28,Bagel,62,48,2.5,0.7,Cloudy,Yes,True
+2024-11-29,Croissant,75,66,3.5,1.1,Sunny,No,True
+2024-11-29,Sourdough,31,26,8.0,2.2,Sunny,No,True
+2024-11-29,Muffin,50,34,2.75,0.85,Sunny,No,True
+2024-11-29,Cinnamon Roll,43,32,4.0,1.3,Sunny,No,True
+2024-11-29,Bagel,62,42,2.5,0.7,Sunny,No,True

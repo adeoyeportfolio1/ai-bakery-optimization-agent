@@ -52,11 +52,7 @@ def retrieve_rules(query: str, n_results: int = 5) -> str:
     return "\n\n".join(results["documents"][0])
 
 
-llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
-    temperature=0.0,
-    api_key=key,
-)
+    model="openai/gpt-oss-120b",
 
 parser = JsonOutputParser(pydantic_object=BakePlan)
 

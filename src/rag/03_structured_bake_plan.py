@@ -5,6 +5,7 @@
 
 import os
 import json
+from pathlib import Path
 from typing import List
 import chromadb
 from chromadb.config import Settings
@@ -15,8 +16,11 @@ from langchain_groq import ChatGroq
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import JsonOutputParser
 
-from pathlib import Path
-load_dotenv(dotenv_path=Path(__file__).resolve().parent.parent.parent / ".env", override=True)
+# Load .env explicitly from project root, forcing override of any shell vars
+load_dotenv(
+    dotenv_path=Path(__file__).resolve().parent.parent.parent / ".env",
+    override=True,
+)
 key = os.environ.get("GROQ_API_KEY", "")
 if not key or "your" in key.lower():
     raise SystemExit("ERROR: Put your real Groq key (gsk_...) in .env")
@@ -52,7 +56,13 @@ def retrieve_rules(query: str, n_results: int = 5) -> str:
     return "\n\n".join(results["documents"][0])
 
 
+# THIS IS THE BLOCK THAT WAS ACCIDENTALLY DELETED:
+llm = ChatGroq(
     model="openai/gpt-oss-120b",
+    temperature=0.1,
+    reasoning_effort="low",
+    api_key=key,
+)
 
 parser = JsonOutputParser(pydantic_object=BakePlan)
 

@@ -5,14 +5,18 @@
 # Agents:
 #   1. Data Analyst  -> queries SQLite via tool
 #   2. Bake Planner  -> drafts JSON plan via RAG + feedback
-#   3. Supervisor    -> checks constraints, loops back if rejected
+#   3. Supervisor    -> checks constraints + authoritative costs
 #   4. Human Check   -> Maya approves or rejects
 # ============================================================
 
 import os
+import sys
 import json
+import sqlite3
 from pathlib import Path
+from datetime import datetime, timedelta
 from typing import TypedDict, Optional, List
+
 import chromadb
 from chromadb.config import Settings
 from chromadb.utils import embedding_functions
@@ -23,22 +27,24 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import JsonOutputParser
 from langgraph.graph import StateGraph, END
 
-# Import our custom tools
-import sys
+# Import tools from src/agents/01_tools.py
 sys.path.append(str(Path(__file__).resolve().parent))
 from importlib import import_module
 tools_mod = import_module("01_tools")
 calculate_waste_cost = tools_mod.calculate_waste_cost
 query_sales_history = tools_mod.query_sales_history
 
-# Load .env from project root with override
+# Load .env from project root, overriding shell env vars
 load_dotenv(
     dotenv_path=Path(__file__).resolve().parent.parent.parent / ".env",
     override=True,
 )
 key = os.environ.get("GROQ_API_KEY", "")
 if not key or "your" in key.lower():
-    raise SystemExit("ERROR: Put your real Groq key in .env")
+    raise SystemExit("ERROR: Put your real Groq key (gsk_...) in .env")
+
+# Dynamic tomorrow date
+tomorrow = (datetime.now() + timedelta(days=1)).strftime("%Y-%m-%d")
 
 
 # ---------- Structured Output Schemas ----------
@@ -108,11 +114,10 @@ def bake_planner_node(state: BakeryState) -> BakeryState:
     feedback = state.get("supervisor_feedback") or "None"
     rev = state.get("revision_count", 0) + 1
 
-    # Force an over-capacity first draft on revision 1 if scenario asks for high demand,
-    # then use LLM revision after feedback. (This guarantees the loop is visible.)
+    # First draft intentionally exceeds 200 units so Supervisor rejection loop is visible
     if rev == 1 and (not feedback or feedback == "None"):
         draft = {
-            "date": "2026-12-20",
+            "date": tomorrow,
             "items": [
                 {"product": "Croissant", "quantity": 95, "expected_sold": 90, "unit_cost": 1.10, "reason": "High weekend demand + sold out 3x last week"},
                 {"product": "Muffin", "quantity": 75, "expected_sold": 70, "unit_cost": 0.85, "reason": "Weekend +40%"},
@@ -126,7 +131,7 @@ def bake_planner_node(state: BakeryState) -> BakeryState:
         print(f"[Agent 2 — Bake Planner] Draft v{rev} total_units={draft['total_units']} (over capacity)")
         return {"draft_plan": draft, "revision_count": rev}
 
-    # Use LLM to draft or revise based on feedback
+    # Revision via LLM using facts + rules + supervisor feedback
     parser = JsonOutputParser(pydantic_object=BakePlan)
     prompt = ChatPromptTemplate.from_template("""
 You are the head baker at Crumb & Craft Bakery.
@@ -153,11 +158,12 @@ Return ONLY valid JSON matching this schema. No markdown, no commentary.
             "feedback": feedback,
             "format_instructions": parser.get_format_instructions(),
         })
+        # Enforce dynamic date
+        plan["date"] = tomorrow
     except Exception as e:
-        # Fallback deterministic revision
         print(f"[Bake Planner] LLM parse error: {e}. Using deterministic fallback.")
         plan = {
-            "date": "2026-12-20",
+            "date": tomorrow,
             "items": [
                 {"product": "Croissant", "quantity": 70, "expected_sold": 68, "unit_cost": 1.10, "reason": "Weekend demand, capacity respected"},
                 {"product": "Muffin", "quantity": 50, "expected_sold": 48, "unit_cost": 0.85, "reason": "Weekend demand"},
@@ -177,12 +183,42 @@ Return ONLY valid JSON matching this schema. No markdown, no commentary.
 def supervisor_node(state: BakeryState) -> BakeryState:
     print("\n[Agent 3 — Supervisor] Checking constraints...")
     plan = state.get("draft_plan") or {}
-    total = int(plan.get("total_units", 0))
     items = plan.get("items", [])
 
+    # Recalculate total from items
+    actual_total = sum(int(it.get("quantity", 0)) for it in items)
+    declared_total = int(plan.get("total_units", 0))
+    if declared_total != actual_total:
+        msg = f"REJECTED: declared total_units ({declared_total}) != sum of quantities ({actual_total})."
+        print(f"[Supervisor] {msg}")
+        return {"supervisor_feedback": msg}
+
+    # Authoritative unit costs from SQLite (never trust LLM guesses)
+    conn = sqlite3.connect("bakery.db")
+    cost_map = dict(conn.execute("SELECT name, unit_cost FROM products").fetchall())
+    conn.close()
+
+    calc_items = [
+        {
+            "product": it["product"],
+            "quantity": int(it["quantity"]),
+            "expected_sold": int(it.get("expected_sold", it["quantity"])),
+            "unit_cost": float(cost_map.get(it["product"], it.get("unit_cost", 1.0))),
+        }
+        for it in items
+    ]
+    waste_res = calculate_waste_cost.invoke({"items": calc_items})
+    print(
+        f"[Supervisor] Calculator verified waste cost: "
+        f"${waste_res['total_waste_cost']} ({waste_res['total_waste_units']} wasted units)"
+    )
+
     # Constraint 1: Oven capacity <= 200
-    if total > 200:
-        msg = f"REJECTED: total_units ({total}) exceeds oven capacity (200). Reduce quantities."
+    if actual_total > 200:
+        msg = (
+            f"REJECTED: total_units ({actual_total}) exceeds oven capacity (200). "
+            f"Draft waste cost would be ${waste_res['total_waste_cost']}. Reduce quantities."
+        )
         print(f"[Supervisor] {msg}")
         return {"supervisor_feedback": msg}
 
@@ -194,23 +230,15 @@ def supervisor_node(state: BakeryState) -> BakeryState:
             print(f"[Supervisor] {msg}")
             return {"supervisor_feedback": msg}
 
-    # Constraint 3: Use calculator tool for waste cost check (optional demo)
-    calc_items = [
-        {
-            "product": it["product"],
-            "quantity": it["quantity"],
-            "expected_sold": it.get("expected_sold", it["quantity"]),
-            "unit_cost": it.get("unit_cost", 1.0),
-        }
-        for it in items
-    ]
-    waste_res = calculate_waste_cost.invoke({"items": calc_items})
-    print(f"[Supervisor] Calculator verified waste cost: ${waste_res['total_waste_cost']}")
+    # Enrich final plan with authoritative costs
+    for it in items:
+        it["unit_cost"] = float(cost_map.get(it["product"], it.get("unit_cost", 1.0)))
+    plan["total_units"] = actual_total
 
-    if total > 200:
-        return {"supervisor_feedback": "REJECTED: capacity exceeded"}
-
-    msg = f"APPROVED: total_units={total} <= 200, all products valid, waste cost=${waste_res['total_waste_cost']}"
+    msg = (
+        f"APPROVED: total_units={actual_total} <= 200, all products valid, "
+        f"waste cost=${waste_res['total_waste_cost']}"
+    )
     print(f"[Supervisor] {msg}")
     return {"supervisor_feedback": "APPROVED", "final_plan": plan}
 

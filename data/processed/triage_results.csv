@@ -1,0 +1,44 @@
+message_id,category,urgency,needs_human_approval,draft_reply,true_hint
+MSG-0001,Allergen Question,low,False,"Hello [NAME_REDACTED],
+
+Thank you for reaching out! While our standard cake menu includes dairy‑based fillings such as buttercream, cream cheese, and chocolate ganache, we can create a dairy‑free (vegan) cake by using a plain sponge (Vanilla, Chocolate, Lemon, or Red Velvet) and a dairy‑free frosting such as a coconut‑based buttercream or a fruit glaze. Please let us know which flavor you’d prefer and any specific dairy‑free frosting you have in mind, and we’ll confirm availability for a 10‑inch cake next week.
+
+Best regards,
+Maya
+Crumb & Craft Bakery",Order Request
+MSG-0002,Allergen Question,low,False,"Hi [NAME_REDACTED],
+
+We’re happy to accommodate vegan and dairy‑free requests! For a 10‑inch cake we can use our vanilla or chocolate sponge with dairy‑free alternatives such as almond milk and coconut‑based buttercream or a fresh fruit filling. Please let us know which flavor and filling you’d prefer, and we’ll confirm availability for next week.
+
+Thank you for reaching out!
+
+Best,
+Crumb & Craft Bakery",Order Request
+MSG-0003,Allergen Question,low,True,"Hello [NAME_REDACTED],
+
+Thank you for reaching out! Our current menu includes vanilla, chocolate, lemon, and red velvet sponge cakes with buttercream, cream cheese, chocolate ganache, or fresh fruit fillings—all of which contain dairy. We don’t currently offer a certified vegan or dairy‑free cake option. I’ll forward your request to Maya for review, and we’ll let you know if we can accommodate a dairy‑free alternative for your 10‑inch cake.
+
+Best regards,
+Crumb & Craft Bakery",Order Request
+MSG-0004,Allergen Question,low,False,"Our sourdough is prepared in a kitchen that also handles dairy, so while we can make a dairy‑free request with 72 hours notice, we cannot guarantee zero cross‑contact. If you have a severe lactose intolerance, please consult your medical professional and order at your own risk.",Allergen Question
+MSG-0005,Order Request,high,False,"Thank you for reaching out! We'd be happy to make a chocolate 8‑inch cake with buttercream for your birthday on Saturday. Our standard 8‑inch cake starts at $45 and serves 10‑12 guests. If you need additional servings, they are $6 each. Please let us know the number of guests, any preferred fillings or decorations, and confirm the pickup or delivery details. You can reply here, or we can discuss further by phone or email at your convenience.",Order Request
+MSG-0006,Complaint,medium,True,"We’re sorry to hear the cinnamon rolls arrived stale. Refunds require manager review, so Maya will look into this right away. We’ll contact you shortly at the phone number you provided. Thank you for bringing this to our attention.",Complaint
+MSG-0007,Order Request,high,True,"Thank you for reaching out! Our custom cakes require at least 72 hours notice, and rush orders need direct approval from Maya. I’ll forward your request, and Maya will get back to you shortly to confirm if we can accommodate the tomorrow deadline.",Order Request
+MSG-0008,Allergen Question,low,False,"Our sourdough is prepared in a kitchen that also handles dairy, so while we can make a dairy‑free request with 72 hours notice, we cannot guarantee zero cross‑contact. If you have a severe lactose intolerance, please consult your medical professional and order at your own risk.",Allergen Question
+MSG-0009,Order Request,medium,False,"Thank you for your order! We can prepare a 6‑inch Red Velvet cake with cream cheese filling for pickup on Friday at 3 PM. A $20 delivery fee is not needed since you’ll be picking it up. Please let us know how you’d like to pay the deposit today, and we’ll hold the cake for you. Looking forward to serving you!",Order Request
+MSG-0010,Complaint,medium,True,"We’re sorry to hear the cinnamon rolls arrived stale. I’ve forwarded your concern to our manager, Maya, for review. She will contact you shortly to discuss next steps. Thank you for bringing this to our attention.",Complaint
+MSG-0011,Catering/Event,medium,False,"Hello,
+
+Thank you for reaching out about your office party on the 20th. For a sheet cake serving approximately 50 guests, our pricing would be based on our custom cake rates: $45 for the first 12 servings plus $6 for each additional serving. That works out to about $273 for a 50‑serving cake.
+
+We’d be happy to provide a quote for the 100 croissants as well; could you let us know if you have a preferred size or any specific flavor requirements? Once we have those details, we can send you a complete estimate.
+
+Please feel free to reply here or email us at [EMAIL_REDACTED] with any additional information.
+
+Best regards,
+Maya
+Crumb & Craft Bakery",Catering/Event
+MSG-0012,Complaint,medium,True,We’re sorry to hear the cinnamon rolls arrived stale. Our team will review your request and get back to you shortly. A manager (Maya) will contact you at the phone number you provided to discuss next steps.,Complaint
+MSG-0013,Complaint,medium,True,"We’re sorry to hear the cinnamon rolls arrived stale. Refunds require manager review, so Maya will follow up with you shortly to resolve this. Thank you for bringing it to our attention.",Complaint
+MSG-0014,Allergen Question,low,False,"Our sourdough is prepared in a kitchen that also handles dairy, so while we can make a dairy‑free request with 72 hours notice, we cannot guarantee zero cross‑contact. If you have a severe lactose intolerance, please consult your medical professional and order at your own risk.",Allergen Question
+MSG-0015,Order Request,high,False,"Thank you for reaching out! We'd be happy to make a chocolate 8‑inch cake with buttercream for your birthday on Saturday. Our standard 8‑inch cake starts at $45 and serves 10‑12 guests. If you need additional servings, they are $6 each. Please let us know the number of guests, any preferred fillings or decorations, and confirm the pickup or delivery details. You can reply here or contact us at (555) 123‑4567 or via email. We look forward to baking your celebration cake!",Order Request

@@ -43,14 +43,12 @@ def calculate_waste_cost(items: list[dict]) -> dict:
 @tool
 def query_sales_history(days: int = 7) -> str:
     """
-    Query bakery.db for recent sales facts: average units sold per product,
-    stockout count (sold == baked), and weather breakdown for the last N days.
-    Use this tool to get real historical numbers before planning.
+    Query bakery.db for recent sales facts: average units sold/baked per product,
+    stockout counts, authoritative unit costs/prices, and weather breakdown.
     """
     conn = sqlite3.connect("bakery.db")
     cur = conn.cursor()
 
-    # Get last N distinct dates in DB
     cur.execute(
         "SELECT DISTINCT date FROM sales ORDER BY date DESC LIMIT ?",
         (days,),
@@ -60,47 +58,40 @@ def query_sales_history(days: int = 7) -> str:
         conn.close()
         return "No sales data found."
 
-    oldest = min(dates)
-    newest = max(dates)
+    oldest, newest = min(dates), max(dates)
 
-    # Averages per product over those dates
     cur.execute(
         """
         SELECT p.name,
                ROUND(AVG(s.units_sold), 1) AS avg_sold,
                ROUND(AVG(s.units_baked), 1) AS avg_baked,
-               SUM(CASE WHEN s.units_sold = s.units_baked THEN 1 ELSE 0 END) AS stockout_days
+               SUM(CASE WHEN s.units_sold = s.units_baked THEN 1 ELSE 0 END) AS stockout_days,
+               p.unit_cost,
+               p.selling_price
         FROM sales s
         JOIN products p ON s.product_id = p.product_id
         WHERE s.date >= ?
-        GROUP BY p.name
+        GROUP BY p.name, p.unit_cost, p.selling_price
         ORDER BY avg_sold DESC
         """,
         (oldest,),
     )
     rows = cur.fetchall()
 
-    # Weather counts
     cur.execute(
-        """
-        SELECT weather, COUNT(*) FROM sales
-        WHERE date >= ? GROUP BY weather
-        """,
+        "SELECT weather, COUNT(*) FROM sales WHERE date >= ? GROUP BY weather",
         (oldest,),
     )
     weather_rows = cur.fetchall()
-
     conn.close()
 
-    lines = [
-        f"Sales history from {oldest} to {newest} ({len(dates)} days):",
-    ]
-    for name, avg_sold, avg_baked, stockouts in rows:
+    lines = [f"Sales history {oldest} to {newest} ({len(dates)} days):"]
+    for name, avg_sold, avg_baked, stockouts, unit_cost, price in rows:
         lines.append(
-            f"  - {name}: avg_sold={avg_sold}, avg_baked={avg_baked}, stockout_days={stockouts}"
+            f"  - {name}: avg_sold={avg_sold}, avg_baked={avg_baked}, "
+            f"stockout_days={stockouts}, unit_cost=${unit_cost:.2f}, price=${price:.2f}"
         )
     lines.append("Weather distribution:")
     for w, c in weather_rows:
         lines.append(f"  - {w}: {c} product-days")
-
     return "\n".join(lines)

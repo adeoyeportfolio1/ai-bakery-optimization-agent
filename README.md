@@ -71,3 +71,10 @@ Open the Crumb & Craft Manager Window: https://myportfolio19.github.io/ai-bakery
 
 The dashboard shows: Daily Waste % Gauge (24.9% vs 15% target), Actual Sales vs AI Forecast line chart, Waste Cost by Product bar chart, and Stockout Matrix.
 
+
+## Live Interactive Dashboard
+
+Open the Crumb & Craft Manager Window: https://myportfolio19.github.io/ai-bakery-optimization-agent/dashboard/bakery_dashboard.html
+
+The dashboard shows: Daily Waste % Gauge, Actual Sales vs AI Forecast line chart, Waste Cost by Product bar chart, and Stockout Matrix.
+

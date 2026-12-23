@@ -68,3 +68,9 @@ ai-bakery-optimization-agent/
 |-- dashboard/              # bakery_dashboard_data.csv, bakery_dashboard.html, message_triage_summary.csv
 |-- requirements.txt
 `-- .env.example
+
+## Copyright and usage
+
+Copyright (c) 2026 ADEOYE. All rights reserved.
+
+No part of this project may be copied, reproduced, redistributed, sublicensed, sold, modified, or used to create derivative works without prior written permission from the copyright holder.
